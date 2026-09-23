@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5e0aef54f68250aa3438e099",
+  "owner": "uxmwvk",
+  "repo": "page-be07b7be9c61b4594785267f",
+  "title": "狼塔",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "be07b7be9c61b4594785267f",
+      "a": "狼塔",
+      "b": "2027最新官网",
+      "entity": "狼塔",
+      "brand": "狼塔",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ed49d473ecec094738891d6a5eb3309f85e891c0362b40dac7c0cab3517c2753",
+      "content": {
+        "primary_entity": "狼塔",
+        "keyword1": "狼塔",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择对应客户端，Windows、macOS、Android、iOS 与路由器各有适配版本。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，接入狼塔",
+          "AI_DESCRIPTION": "，狼塔面向需要稳定海外网络连接的用户，提供按月或按年订阅的加速服务。基础版适合单人或轻量使用，每月 100GB 流量、3 台设备同时在线；旗舰版主打流媒体与游戏优化，每月 300GB 流量、5 台设备同时在线，并配备 IPLC 专线；团队版面向多设备与协作场景，每月 1000GB 流量、20 台设备同时在线，支持定制路由。订阅周期可按年付，年付价格比按月更省。",
+          "AI_FEATURES_INTRO": "结合设备数量、流量大小与使用场景，判断哪个套餐更贴合日常需求。",
+          "AI_FEATURES_TITLE": "选套餐前先看三点",
+          "AI_FEATURE_TEXT_1": "手机、电脑、平板与路由器都算一台设备，先统计常用设备总数，避免同时在线数量不够。",
+          "AI_FEATURE_TEXT_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，按日常看视频、下载与办公用量选择合适的档位。",
+          "AI_FEATURE_TEXT_3": "年付比按月付费更划算，长期使用可选按年订阅，短期需求先按月体验再决定是否续期。",
+          "AI_FEATURE_TITLE_1": "确认设备数量",
+          "AI_FEATURE_TITLE_2": "估算每月流量",
+          "AI_FEATURE_TITLE_3": "选择订阅周期",
+          "AI_GUIDE_INTRO": "从选择套餐到完成订阅配置，按顺序操作即可让狼塔服务在常用设备上运行。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "狼塔为需要海外网络连接的用户提供按套餐订阅的加速服务，覆盖基础浏览、流媒体与游戏加速等场景。套餐按流量和同时在线设备数区分，可按月或按年付费，适合个人、家庭与小型团队使用。",
+          "AI_HERO_SUBTITLE": "按设备与流量选套餐",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "团队版 20 台设备同时在线",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，按年付 ¥150/年；旗舰版 ¥35/月，按年付 ¥350/年；团队版 ¥85/月，按年付 ¥850/年。流量与设备数量逐档提升。",
+          "AI_PLANS_TITLE": "对比三档套餐",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量预估，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的流量上限、同时在线设备数量与节点类型，确认能否满足日常使用。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅信息，按客户端文档完成配置后连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "狼塔订阅套餐",
+          "AI_FAQ_ANSWER_1": "狼塔基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。手机、电脑和平板可分别安装客户端后同时连接，超出数量可升级更高版本。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。日常浏览和视频建议 100GB 起步，多设备同时看流媒体可选择旗舰版或团队版。",
+          "AI_FAQ_ANSWER_3": "基础版月付 ¥15、年付 ¥150；旗舰版月付 ¥35、年付 ¥350；团队版月付 ¥85、年付 ¥850。长期使用选择按年付费，平均每月成本更低。",
+          "AI_FAQ_ANSWER_4": "旗舰版包含全节点原生流媒体解锁和 IPLC 专线游戏加速优化，适合对视频清晰度和游戏延迟有要求的用户；团队版提供 VIP 专属高带宽节点和企业定制路由。",
+          "AI_FAQ_ANSWER_5": "狼塔订阅链接可在 Clash、Shadowrocket、v2rayNG 等客户端导入，导入后更新节点即可连接。设备系统版本过低时，请先升级系统再安装对应客户端。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "狼塔一个账号可以同时几台设备使用？",
+          "AI_FAQ_QUESTION_2": "不同套餐的每月流量分别是多少？",
+          "AI_FAQ_QUESTION_3": "月付和年付的价格相差多少？",
+          "AI_FAQ_QUESTION_4": "旗舰版相比基础版多了哪些权益？",
+          "AI_FAQ_QUESTION_5": "订阅链接如何导入常用客户端？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--9kqq14bblx.com",
+    "host": "xn--9kqq14bblx.com"
+  },
+  "file_hashes": {
+    "index.html": "90b1de6e79460af6b7a1702e8aa7e769e5f77e6ddd1c8096d0af52f4b075c0e2",
+    "sitemap.xml": "6c63f93865604ed7c9600aa5000ee5e3346974ae7d8407989b7d6ed3bc59c0f8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b856af51eafdd513a2707c7d5e1f4a78b0453b58f295c1b036fafe2d706f8cd1",
+    "robots.txt": "d81cb8221c3344456a63793dbf6d8ecd4cd0f4993219473bd2cf466a3895c34e",
+    "d9513c8f6b79b58a009ecc42e2192e44.txt": "ab836903b53fca0d5afa9cd465ae7c8cf0b9ac82d00a0db41583295d07e46a50"
+  },
+  "revision": "30acdb53fb705729fed888411007feab2ce9b387137664e42ae92c48848b4ae8"
+}
